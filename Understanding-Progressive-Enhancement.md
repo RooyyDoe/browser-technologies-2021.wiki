@@ -21,3 +21,5 @@ Focuses on the content. Content is the reason we create websites every website d
 The writer talks a lot about how people can be different and that you need to keep remembering that. They can work with older browsers or have an older telephone that can't handle all the new features that have come out in the years. For this, they need a back-up plan and that is why you need to work from the content.
 
 Also, keep in mind that some people have disabilities that can nuisance the user experience on a browser or mobile device. Maybe they only have one hand that they can use or they can't see. So you need to think about the interaction as well.
+
+_[Article Link](https://alistapart.com/article/understandingprogressiveenhancement/)_
