@@ -1,4 +1,4 @@
-Article by **Aaron Gustafson**
+Article by [Aaron Gustafson](https://alistapart.com/author/agustafson/)
 
 >Progressive enhancement means you make sure the core functionality works, and then you add extra features when the browser can handle these features.
 
