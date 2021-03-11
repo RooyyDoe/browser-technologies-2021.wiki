@@ -13,6 +13,19 @@ Het is zeker verstandig dat je als developer ook rekening houd met gebruikers di
 
 ## Web applicaties testen met slechte verbinding
 
+### Twitch.TV
+
+<details>
+<summary>Connection to Twitch.tv on slow internet</summary>
+
+![connection time](![Schermafbeelding 2021-03-11 om 15 56 04](https://user-images.githubusercontent.com/40355914/110807916-cb6a4c80-8283-11eb-8c8c-6969d9a3398c.png))
+
+</details>
+
+Twitch.tv heeft ongeveer 20 seconden nodig om in te laden op **Langzaam 3G** verbinding. Twitch is een streaming platform en maakt dus veel gebruik van boxes met live video's hierin. Op deze manier is het erg beslastend voor gebruikers met een slechte internet verbinding. Toch vond ik het aardig snel gaan voor hoeveel verschillende streams er stonden op de homepagina.
+
+Ook kon ik direct interacteren met een stream en kreeg ik al binnen 5 seconden te zien welke streamers ik volg en welke hiervan daadwerkelijk online zijn. 
+
 
 
 ## Handige tips
@@ -41,6 +54,8 @@ Ik wil hier laten zien hoe je op een makkelijke manier een slome connectie kan s
 <summary>Best & Worst places for internet Quality</summary>
 
 ![Best & Worst internet quality](https://cdn.statcdn.com/Infographic/images/normal/24261.jpeg)
+
+<img width="721" alt="Schermafbeelding 2021-03-11 om 16 13 00" src="https://user-images.githubusercontent.com/40355914/110808852-ac1fef00-8284-11eb-99d0-36e2069cb119.png"> 
 
 </details>
 
