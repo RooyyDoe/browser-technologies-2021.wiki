@@ -15,7 +15,7 @@ Er zijn verschillende redenen waarom sommige mensen Javascript uitzetten. Het pe
 
 ****
 
-Het gebruik van JavaScript heeft natuurlijk voordelen en nadelen. Ik vind zelf dat de meeste nadelen erg gerelateerd zijn aan bepaalde doelgroepen. Toch wil ik alle punten eventjes neerzetten die ik heb kunnen vinden online. Dit zijn meningen van developers, maar ook van mensen die puur en alleen het internet gebruiken om te browsen.
+Het uitzetten van JavaScript heeft natuurlijk voordelen en nadelen. Ik vind zelf dat de meeste voordelen erg gerelateerd zijn aan bepaalde doelgroepen. Toch wil ik alle punten eventjes neerzetten die ik heb kunnen vinden online. Dit zijn meningen van developers, maar ook van mensen die puur en alleen het internet gebruiken om te browsen.
 
 ### Pro's
 
