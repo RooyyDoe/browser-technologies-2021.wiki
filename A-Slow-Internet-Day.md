@@ -18,15 +18,48 @@ Het is zeker verstandig dat je als developer ook rekening houd met gebruikers di
 <details>
 <summary>Connection to Twitch.tv on slow internet</summary>
 
-![connection time](![Schermafbeelding 2021-03-11 om 15 56 04](https://user-images.githubusercontent.com/40355914/110807916-cb6a4c80-8283-11eb-8c8c-6969d9a3398c.png))
+![connection time](https://user-images.githubusercontent.com/40355914/110807916-cb6a4c80-8283-11eb-8c8c-6969d9a3398c.png)
 
 </details>
 
 Twitch.tv heeft ongeveer 20 seconden nodig om in te laden op **Langzaam 3G** verbinding. Twitch is een streaming platform en maakt dus veel gebruik van boxes met live video's hierin. Op deze manier is het erg beslastend voor gebruikers met een slechte internet verbinding. Toch vond ik het aardig snel gaan voor hoeveel verschillende streams er stonden op de homepagina.
 
-Ook kon ik direct interacteren met een stream en kreeg ik al binnen 5 seconden te zien welke streamers ik volg en welke hiervan daadwerkelijk online zijn. 
+Ook kon ik direct interacteren met een stream en kreeg ik al binnen 5 seconden te zien welke streamers ik volg en welke hiervan daadwerkelijk online aan het streamen waren. 
 
+### bol.com
 
+<details>
+<summary>Connection to bol.com on slow internet</summary>
+
+![Schermafbeelding 2021-03-11 om 16 36 08](https://user-images.githubusercontent.com/40355914/110812471-ed65ce00-8287-11eb-9f1f-75e49085cbef.png)
+
+</details>
+
+Wanneer ik probeer met connecten bij bol.com zie ik als eerst 20 seconden een lege pagina en daarna beginnen de elementen in te laden. Bol.com maakt natuurlijk gebruik van veel afbeeldingen en dat merkt je ook wel bij het inladen. Wanneer de pagina begint in te laden zie je allemaal lege vakken die langzaam gevuld worden met plaatjes. Uiteindelijk duurde het 45 seconden voordat alle elementen met afbeeldingen daadwerkelijk zichtbaar werden. 
+
+### apps.ua
+
+<details>
+<summary>Connection to apps.ua on slow internet</summary>
+
+![Schermafbeelding 2021-03-11 om 16 36 08](https://user-images.githubusercontent.com/40355914/110812471-ed65ce00-8287-11eb-9f1f-75e49085cbef.png)
+
+</details>
+
+Dit is een interactieve web applicatie waar ze het proces laten zien hoe ze een **Apple Cider** maken. Je moet voor deze web applicatie een goede connectie hebben anders doet die het voor geen ene meter. Hij laat een video zien door middel van de interactie van de gebruiker. Jij moet op toetsen drukken om de video verder te laten spelen. Als je verbind met een slechte connectie lukt dit niet en blijft hij heel veel haperen en komen de notificaties om op een knop te klikken heel laat.
+
+### lolesports.com
+
+<details>
+<summary>Connection to lolesports.com on slow internet</summary>
+
+![Schermafbeelding 2021-03-11 om 17 20 37](https://user-images.githubusercontent.com/40355914/110819366-68ca7e00-828e-11eb-9713-8d3fc5aecc1a.png)
+
+</details>
+
+Op deze esports pagina wordt heel veel content geladen. Ik vind een plus punt dat ze een loading state aangeven dus niet een blanke pagina met niks hierop. Je ziet daadwerkelijk dat er wat aan het laden is en dat geeft de user al sneler de neiging om te wachten inplaats van weg te gaan. Daarnaast heeft de website aardig moeite met het inladen van alle images/banners.
+
+****
 
 ## Handige tips
 
