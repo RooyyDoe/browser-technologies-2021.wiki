@@ -19,13 +19,41 @@ Het gebruik van JavaScript heeft natuurlijk voordelen en nadelen. Ik vind zelf d
 
 ### Pro's
 
+1. Beveiliging
+2. Browser Support
+3. Geen advertenties
+4. Snelheid
+5. Duidelijk waaruit de content bestaat
+
 ### Con's
+
+1. Slechtere user experience
+2. Media is minder goed bereikbaar ( Images, videos, maps, graphics, etc )
+3. gebruiker kan zich moeilijker bewegen door de web applicatie
+4. Externe calls zullen niet werken
+
 
 ## Websites testen
 
 
 
 ## Manieren om Javascript uit te zetten
+
+Als developer heb je vast wel eens van de web developer tool gehoord. Hierin heb je verschillende functionaliteiten zitten waaronder dus ook de functie die ervoor kan zorgen dat JavaScript globaal wordt uitgeschakeld. Op deze manier hoef je dus niet in je **Chrome** browser te gaan zoeken, maar kan je een extensie installeren die deze functionaliteit direct beschikbaar heeft met één klik.
+
+![Web Developer Interface](https://i.ibb.co/bRvsNp2/Schermafbeelding-2021-03-11-om-13-41-49.png)
+
+[Web Developer](https://chrome.google.com/webstore/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm?hl=nl)
+
+****
+
+Op deze manier kan je bij **Google Chrome** in je browser JavaScript globaal uitschakelen:
+
+1. Select **Settings** from the three-dot menu icon.
+2. Scroll to the bottom and click **Advanced**.
+3. Click **Content Settings** in the **Privacy and security** section.
+4. Click **JavaScript**.
+5. Click **Allowed (recommended)** to change it to **Block**.
 
 ## Bronnen lijst
 
