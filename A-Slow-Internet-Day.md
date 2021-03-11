@@ -2,12 +2,38 @@
 
 Er zijn zoveel verschillende manieren om met het internet in aanraking te komen in deze tijd. Er zijn in de jaren zoveel verschillende mobieltjes bij gekomen die beschikking hebben tot het internet, maar ook consoles zoals de **Switch, Playstation Portable, Xbox, Nintendo Wii** en noem maar op. De ene telefoon heeft een betere verbinding dan de andere. Tegenwoordig hebben de nieuwste telefoons allemaal 4G of zelfs al 5G. Hiermee heb je een snelle laad tijd in mobiele browsers, maar wat nou als je deze verbinding niet hebt en nog vast zit aan de 2G of 3G verbindingen.. Kan je dan nog steeds alle moderne web applicaties snel inladen? 
 
-![Slow internet](https://fossbytes.com/wp-content/uploads/2019/07/Slow-internet-e1562588537906.jpg) 
+![Slow internet](https://static01.nyt.com/images/2020/05/20/business/20Techfix-illo/20Techfix-illo-jumbo.gif?quality=90&auto=webp) 
 
-Het is verstandig dat je als developer ook rekening houd met gebruikers die slomer internet hebben. Er is een groot deel van de wereld met sloom internet als zij meer dan 20 seconden moeten inladen, omdat er een shit load van images, javascript of iets dergelijks op je web applicatie staat is dit veelte veel om inteladen voor zo'n gebruiker. Er zijn een aantal stappen die je kan nemen om de pijn van gebruikers met sloom internet te verlichten:
+Het is zeker verstandig dat je als developer ook rekening houd met gebruikers die slomer internet hebben. Er is een groot deel van de wereld met sloom internet. Wanneer een web applicatie te veel beladen is met grote afbeeldingen of Javascript/CSS dan gaat dit voor gebruikers met traag internet veelte lang duren. Er zijn een aantal stappen die je kan nemen om de pijn van gebruikers met sloom internet te verlichten:
 
-* Ga voor minimalistisch: als je kijkt naar Google als een voorbeeld, bestaat het uit een schaars ontwerp met meestal tekst, eenvoudige opmaak, heel weinig CSS en weinig of geen scripting. 
+* Ga voor minimalistisch: als je kijkt naar Google als een voorbeeld, bestaat het uit een schaars ontwerp met meestal tekst, eenvoudige opmaak, heel weinig CSS en weinig of geen scripting. De pagina's zullen aanzienlijk sneller inladen, zelfs op browsers met slomer internet.
+* Zorg voor een alternatief: Sommige websites bieden twee versies aan. Een volledige versie voor gebruikers met een goede breedband verbinding en een uigeklede versie voor gebruikers met een slechtere breedband verbinding. Op deze manier pak je beide use cases aan en geef je elke gebruiker wat hij/zij wilt.
+* Maak gebruik van Responsive design: Dit verwijst natuurlijk naar het optimaliseren van je website-ontwerp voor de mobiele versie. Deze kan je ook aanpassen op de verschillende internet verbindingen die er zijn. Dus je past je design aan op de snelheid die de gebruiker heeft.
+* Gebruik ouderwetse optimalisatietechnieken: Hierbij kan je denken aan de techniek waarbij afbeeldingenen zo werden gegenereerd dat hij regel voor regel in werd geladen. Ook kan je hierbij denken aan lazy loading dat er dus pas images wordt ingeladen wanneer deze in het scherm van de gebruiker zichtbaar worden. Hiermee neem je heel veel vertraging weg. Ligt natuurlijk wel aan of je veel gebruik maakt van afbeeldingen.
+
+## Web applicaties testen met slechte verbinding
+
+
+
+## Handige tips
+
+
+
+## Statistieken
+
+<details>
+<summary>Best & Worst places for internet Quality</summary>
+
+![Best & Worst internet quality](https://cdn.statcdn.com/Infographic/images/normal/24261.jpeg)
+
+</details>
 
 ## Bronnen lijst
 
 > https://www.smashstack.com/articles/life-in-the-slow-lane-web-designs-for-slow-internet-connections/
+
+> https://www.nytimes.com/2020/05/20/technology/personaltech/slow-internet-speeds.html
+
+> https://www.statista.com/chart/24261/internet-quality-ranking/
+
+> https://helpdeskgeek.com/networking/simulate-slow-internet-connection-testing/
