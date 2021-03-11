@@ -17,7 +17,23 @@ Het is zeker verstandig dat je als developer ook rekening houd met gebruikers di
 
 ## Handige tips
 
+Ik wil hier laten zien hoe je op een makkelijke manier een slome connectie kan simuleren in de **Google Chrome** browser
 
+1. Wanneer je op een web pagina zit moet je de **Developer tools** openen
+
+![First section](https://helpdeskgeek.com/wp-content/pictures/2016/04/developer-tools-chrome.png.webp)
+
+2. In de **Developer tools** ga je naar de **Network** tab toe en hier zoek je naar de `No Throttling` en klik je hierop
+
+![second section](https://helpdeskgeek.com/wp-content/pictures/2016/05/network-tab-chrome.png.webp)
+
+3. Wanneer je hier op hebt geklikt krijg je een dropdown te zien waaruit je verschillende opties kan kiezen of een custom netwerk connectie kan aanmaken. Zelf test ik altijd tussen de `Regular 3G` & `Good 3G`. Dit zijn de slechtere internet verbindingen. Natuurlijk kan je ook gewoon alles testen. De lijst gaat van de langzaamste connectie naar de snelste.
+
+![Section three](https://helpdeskgeek.com/wp-content/pictures/2016/05/throttle-speeds-chrome.png.webp)
+
+4. Wanneer je een eigen connectie wilt aanmaken moet je dus op de `add` knop klikken en dan krijg je deze pagina voor je te zien. Hier kan je de connectie een naam geven en hoeveel KB up en down de connectie moet hebben.
+
+![Section four](https://helpdeskgeek.com/wp-content/pictures/2016/05/throttle-speeds-chrome.png.webp)
 
 ## Statistieken
 
@@ -25,6 +41,13 @@ Het is zeker verstandig dat je als developer ook rekening houd met gebruikers di
 <summary>Best & Worst places for internet Quality</summary>
 
 ![Best & Worst internet quality](https://cdn.statcdn.com/Infographic/images/normal/24261.jpeg)
+
+</details>
+
+<details>
+<summary>Global digital population as of January 2021</summary>
+
+![Global digital population](https://i.ibb.co/VVSNr8V/Schermafbeelding-2021-03-11-om-15-50-44.png)
 
 </details>
 
