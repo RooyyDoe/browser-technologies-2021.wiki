@@ -88,8 +88,6 @@ Ik wil hier laten zien hoe je op een makkelijke manier een slome connectie kan s
 
 ![Best & Worst internet quality](https://cdn.statcdn.com/Infographic/images/normal/24261.jpeg)
 
-<img width="721" alt="Schermafbeelding 2021-03-11 om 16 13 00" src="https://user-images.githubusercontent.com/40355914/110808852-ac1fef00-8284-11eb-99d0-36e2069cb119.png"> 
-
 </details>
 
 <details>
